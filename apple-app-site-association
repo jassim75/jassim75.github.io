@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["RYTD6GC43U.qa.inlandsea.camp"],
+        "components": [
+          { "/": "/inlandsea/", "?": { "g": "?*" }, "comment": "Wainkum invite link" },
+          { "/": "/inlandsea", "?": { "g": "?*" }, "comment": "Wainkum invite link" },
+          { "/": "/inlandsea/index.html", "?": { "g": "?*" }, "comment": "Wainkum invite link" }
+        ]
+      }
+    ]
+  }
+}

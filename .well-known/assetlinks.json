@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "qa.inlandsea.camp",
+      "sha256_cert_fingerprints": [
+        "AF:33:D6:B3:03:5F:7D:D4:9F:BC:FD:09:2A:84:0C:23:EB:6A:B6:4A:55:D3:F8:2D:BA:44:ED:E7:D2:92:54:81"
+      ]
+    }
+  }
+]
